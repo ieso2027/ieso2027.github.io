@@ -22,17 +22,6 @@
         'Over the coming months, this website will be updated with the First Circular, detailed examination guidelines, field investigation previews, travel logistics, and confirmed partner announcements.'
       ]
     },
-    'venues-confirmed': {
-      category: 'Official',
-      badgeClass: 'badge--teal',
-      date: 'November 2026',
-      title: 'Primary Event Venues: Kunibiki Messe & Sunlake',
-      body: [
-        'The Local Organizing Committee has designated two signature Matsue venues for IESO 2027: Kunibiki Messe (Shimane Prefectural Convention Center) and Sunlake (Shimane Prefectural Youth Center).',
-        'Kunibiki Messe will host the Opening and Closing Ceremonies, Written and Practical Examinations, and multinational team presentations. Sunlake, situated beside the tranquil waters of Lake Shinji, will serve as a hub for student accommodation, collaborative workshops, and cultural exchange.',
-        'Shuttle transportation between both venues, accommodation sites, and coastal fieldwork outcrops will be arranged for all registered delegations.'
-      ]
-    },
     'first-circular': {
       category: 'Registration',
       badgeClass: 'badge--terracotta',
