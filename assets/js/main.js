@@ -1,6 +1,6 @@
 /**
  * IESO 2027 — 20th International Earth Science Olympiad
- * Matsue, Shimane, Japan | August 22–28, 2027
+ * Shimane, JAPAN | August 22–28, 2027
  * Interactive Front-End Logic
  */
 
@@ -15,9 +15,9 @@
       category: 'Official',
       badgeClass: 'badge--teal',
       date: 'December 2026',
-      title: 'Welcome to the Official IESO 2027 Matsue Website',
+      title: 'Welcome to the Official IESO 2027 Shimane, JAPAN Website',
       body: [
-        'We are pleased to launch the preliminary official website for the 20th International Earth Science Olympiad (IESO 2027), to be hosted in Matsue City, Shimane Prefecture, Japan, from August 22 to 28, 2027.',
+        'We are pleased to launch the preliminary official website for the 20th International Earth Science Olympiad (IESO 2027), to be hosted in Shimane Prefecture, Japan, from August 22 to 28, 2027.',
         'Marking the 20th anniversary of the Olympiad and Japan’s second time hosting since the 10th IESO in Mie (2016), this edition brings together young Earth scientists, mentors, and educators from around the globe to explore dynamic geological, atmospheric, oceanic, and planetary systems.',
         'Over the coming months, this website will be updated with the First Circular, detailed examination guidelines, field investigation previews, travel logistics, and confirmed partner announcements.'
       ]
@@ -92,7 +92,7 @@
       cdHours.textContent = '00';
       cdMinutes.textContent = '00';
       cdSeconds.textContent = '00';
-      if (cdDesc) cdDesc.textContent = 'IESO 2027 is underway in Matsue, Shimane!';
+      if (cdDesc) cdDesc.textContent = 'IESO 2027 is underway in Shimane!';
       return;
     }
 

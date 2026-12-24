@@ -1,6 +1,6 @@
 /* ==========================================================================
    IESO 2027 — 20th International Earth Science Olympiad
-   Matsue, Shimane, Japan | August 22–28, 2027
+   Shimane, JAPAN | August 22–28, 2027
    Official Website Stylesheet
    ========================================================================== */
 
@@ -459,7 +459,6 @@ button {
   font-family: var(--font-mono);
   font-size: 0.64rem;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   opacity: 0.8;
   margin-top: 2px;
 }
