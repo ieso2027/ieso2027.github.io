@@ -378,11 +378,23 @@
         return;
       }
 
+      const recipient = document.getElementById('secretariat-email');
+      const organization = document.getElementById('contact-org').value.trim();
+      const topicLabel = document.getElementById('contact-topic').selectedOptions[0].textContent;
+      const body = [
+        'Name: ' + name,
+        'Email: ' + email,
+        ...(organization ? ['Organization / Country: ' + organization] : []),
+        '',
+        message
+      ].join('\n').replace(/\r?\n/g, '\r\n');
+      const subject = 'IESO 2027 — ' + topicLabel;
+
       if (formStatus) {
         formStatus.className = 'form-status is-success';
-        formStatus.textContent = `Thank you, ${name}. Your inquiry has been validated in this preview site. Before public launch, connect this form to your official secretariat email service (e.g., Formspree, Netlify Forms, or server API).`;
+        formStatus.textContent = 'Send the draft in your email app. If it does not open, email ' + recipient.textContent + ' directly.';
       }
-      contactForm.reset();
+      window.location.href = recipient.href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
 
