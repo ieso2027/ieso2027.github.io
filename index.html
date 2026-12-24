@@ -974,9 +974,13 @@
               <img src="assets/images/IGEO_LOGO.jpg" alt="International Geoscience Education Organisation (IGEO) — International Partner" width="68" height="68" loading="lazy" />
             </a>
             <a class="logo-slot logo-slot--telhi" href="https://www.telhi.co.jp">
-              <img src="assets/images/telhi.png" alt="telhi — Platinum Partner" loading="lazy" />
+              <span class="logo-tier">Platinum Partner</span>
+              <img src="assets/images/telhi.png" alt="telhi" loading="lazy" />
             </a>
-            <div class="logo-slot">Regional Host Partner Slot</div>
+            <a class="logo-slot logo-slot--gold" href="https://www.geog.or.jp">
+              <span class="logo-tier">Gold Sponsor</span>
+              <img src="assets/images/chigaku.png" alt="Tokyo Geographical Society" width="68" height="68" loading="lazy" />
+            </a>
           </div>
           <p style="margin:0; font-size:0.86rem; color:var(--color-text-muted);">
             Official organization and sponsor logos will be published here upon formal confirmation.
@@ -1201,9 +1205,12 @@
 
               <div class="form-actions">
                 <span class="form-note">* Required fields. Review and send your inquiry in your email app.</span>
-                <button type="submit" class="btn btn--secondary">Open Email App</button>
+                <a id="open-email" class="btn btn--secondary" href="mailto:info@g.jeso.jp">Open Email App</a>
+                <button type="button" id="copy-inquiry" class="btn btn--primary">Copy Inquiry</button>
               </div>
 
+              <p class="form-note">If your email app does not open, copy your inquiry and send it to info@g.jeso.jp using webmail.</p>
+              <textarea id="draft-text" aria-label="Inquiry to copy" rows="7" style="width:100%" readonly hidden></textarea>
               <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
             </form>
           </div>
@@ -1291,6 +1298,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=contact-2"></script>
 </body>
 </html>

@@ -332,8 +332,12 @@
   }
 
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
+    const openEmail = document.getElementById('open-email');
+    const draft = document.getElementById('draft-text');
+    contactForm.addEventListener('submit', (event) => event.preventDefault());
+
+    function prepareInquiry(event) {
+      draft.hidden = true;
       const name = document.getElementById('contact-name').value.trim();
       const email = document.getElementById('contact-email').value.trim();
       const topic = document.getElementById('contact-topic').value;
@@ -363,14 +367,16 @@
         setFieldError('contact-topic', '');
       }
 
-      if (message.length < 10) {
-        setFieldError('contact-message', 'Please provide at least a short message (10+ characters).');
+      if (!message) {
+        setFieldError('contact-message', 'Please enter your message.');
         valid = false;
       } else {
         setFieldError('contact-message', '');
       }
 
       if (!valid) {
+        event.preventDefault();
+        contactForm.querySelector('.has-error input, .has-error select, .has-error textarea')?.focus();
         if (formStatus) {
           formStatus.className = 'form-status';
           formStatus.textContent = '';
@@ -390,11 +396,30 @@
       ].join('\n').replace(/\r?\n/g, '\r\n');
       const subject = 'IESO 2027 — ' + topicLabel;
 
-      if (formStatus) {
-        formStatus.className = 'form-status is-success';
-        formStatus.textContent = 'Send the draft in your email app. If it does not open, email ' + recipient.textContent + ' directly.';
+      formStatus.className = 'form-status is-success';
+      if (event.currentTarget === openEmail) {
+        openEmail.href = recipient.href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        formStatus.textContent = 'Send the draft in your email app. If it does not open, choose Copy Inquiry.';
+        return;
       }
-      window.location.href = recipient.href + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+      draft.value = 'Subject: ' + subject + '\n\n' + body;
+      draft.hidden = false;
+      draft.select();
+      formStatus.textContent = 'Copy the selected text and send it to ' + recipient.textContent + '.';
+      navigator.clipboard?.writeText(draft.value).then(() => {
+        formStatus.textContent = 'Inquiry copied. Paste it into an email to ' + recipient.textContent + ' and send it.';
+      }).catch(() => {
+        // Keep the text selected for manual copying.
+      });
+    }
+
+    openEmail.addEventListener('click', prepareInquiry);
+    document.getElementById('copy-inquiry').addEventListener('click', prepareInquiry);
+    contactForm.addEventListener('input', () => {
+      draft.hidden = true;
+      formStatus.className = 'form-status';
+      openEmail.href = document.getElementById('secretariat-email').href;
     });
   }
 

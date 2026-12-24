@@ -1722,7 +1722,7 @@ button {
 }
 
 .logo-slot {
-  height: 76px;
+  min-height: 104px;
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -1735,9 +1735,31 @@ button {
   padding: 0 12px;
 }
 
+.logo-slot--telhi,
+.logo-slot--gold {
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 8px;
+}
+
+.logo-tier {
+  align-self: flex-end;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: #e3e9ef;
+  color: #33485c;
+  font: 700 0.72rem/1.4 var(--font-sans);
+}
+
+.logo-slot--gold .logo-tier {
+  background: #fff0bf;
+  color: #734b00;
+}
+
 .logo-slot--telhi img {
   width: min(100%, 210px);
-  height: auto;
+  height: 68px;
+  object-fit: contain;
 }
 
 .sponsor-cta {
