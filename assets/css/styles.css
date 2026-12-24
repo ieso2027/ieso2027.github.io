@@ -1735,15 +1735,9 @@ button {
   padding: 0 12px;
 }
 
-.logo-slot--telhi {
-  overflow: hidden;
-}
-
-/* Zoom past the white margins in the original logo. */
 .logo-slot--telhi img {
   width: min(100%, 210px);
   height: auto;
-  transform: scale(1.9);
 }
 
 .sponsor-cta {
