@@ -33,17 +33,6 @@
         'National coordinators wishing to receive direct updates may submit an inquiry through the contact form below by selecting "National Team / Delegation".'
       ]
     },
-    'fieldwork-preview': {
-      category: 'Program',
-      badgeClass: 'badge--teal',
-      date: 'Spring 2027 (Upcoming)',
-      title: 'Shimane Coastal Fieldwork & ITFI Theme Preview',
-      body: [
-        'Shimane Prefecture sits along the Sea of Japan coast, offering extraordinary geological diversity within short travel distance of Matsue — from Miocene submarine volcanic strata and folded sedimentary sequences to the brackish ecosystem of Lake Shinji and Lake Nakaumi.',
-        'During the International Team Field Investigation (ITFI), multinational teams will collaborate outdoors to collect field data, formulate hypotheses, and present their findings to an international jury.',
-        'Safety protocols, required field gear lists, and weather contingency plans will be distributed to mentors ahead of arrival.'
-      ]
-    },
     'call-for-sponsors': {
       category: 'Sponsors',
       badgeClass: 'badge--gold',
